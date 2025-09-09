@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Luxe Vista</string>
+    <string-array name="room_types">
+        <item>All</item>
+        <item>Ocean View Suite</item>
+        <item>Deluxe Room</item>
+    </string-array>
+
+
+</resources>

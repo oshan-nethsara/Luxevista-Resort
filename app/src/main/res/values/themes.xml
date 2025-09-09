@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Luxevistaresort" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Topics">
+        <item name="android:textColor">#038FFF</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">35sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    <style name="Topics2">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">35sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    <style name="Topics3">
+        <item name="android:textColor">#FB0000</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">35sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+    <style name="buttonstyle">
+        <item name="android:backgroundTint">#038FFF</item> <!-- Navy Blue -->
+        <item name="android:textColor">#FFFFFF</item> <!-- White text -->
+        <item name="android:textStyle">bold</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="Theme.LexeVistaResort" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">#038FFF</item>
+        <item name="colorSecondary">@color/purple_500</item>
+        <item name="colorOnBackground">@color/black</item>
+    </style>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">#038FFF</item>
+        <item name="colorPrimaryDark">@color/purple_500</item>
+        <item name="colorAccent">@color/black</item>
+        <!-- You can add more items to customize the Material Components theme -->
+    </style>
+
+</resources>
